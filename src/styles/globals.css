@@ -1,0 +1,10 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root { color-scheme: light dark; }
+html, body, #__next { min-height: 100%; }
+
+@layer base {
+  html { @apply bg-white text-gray-900 dark:bg-gray-950 dark:text-gray-100; }
+}
